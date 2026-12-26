@@ -1,3 +1,4 @@
-[Version: v1.4.5-early]
+[Version: v1.4.7-full]
 
-* Test Update info aja
+* Fix Bugs
+* Pembaruan beberapa UI & Peningkatan User experience.
