@@ -1,4 +1,5 @@
-[Version: v1.4.7-full]
+[Version: v1.4.9-loveyou]
+[Link: https://mega.nz/file/ZFgmVbqb#CPRLKwvg3Tz8YGk7bjwb_vLfH78cfOqThc968OcO8YQ]
 
 * Fix Bugs
 * Pembaruan beberapa UI & Peningkatan User experience.
