@@ -1,0 +1,137 @@
+! ============================================================
+! adblock.txt untuk DV Blocker [RAW]
+! Fokus: popup iklan bandel, popup GIF, banner, popunder, overlay
+! Format: "!" = komentar | "||domain^" = blokir host | "##selector" = sembunyikan elemen
+! ============================================================
+
+
+! ------------------------------------------------------------
+! 1. BLOKIR DOMAIN / HOST IKLAN (popup, popunder, banner network)
+! ------------------------------------------------------------
+
+! --- Jaringan popup / popunder ---
+||popads.net^
+||popcash.net^
+||propellerads.com^
+||onclickads.net^
+||clickadu.com^
+||hilltopads.net^
+||adcash.com^
+||admaven.com^
+||ad-maven.com^
+||exoclick.com^
+||exosrv.com^
+||juicyads.com^
+||trafficjunky.com^
+||adsterra.com^
+||highperformanceformat.com^
+||a-ads.com^
+||yllix.com^
+||adskeeper.com^
+||richpush.co^
+||pushwhy.com^
+||push-sdk.com^
+
+! --- Jaringan banner / native ad ---
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||adservice.google.com^
+||adnxs.com^
+||pubmatic.com^
+||rubiconproject.com^
+||openx.net^
+||criteo.com^
+||criteo.net^
+||amazon-adsystem.com^
+||media.net^
+||taboola.com^
+||outbrain.com^
+||mgid.com^
+||revcontent.com^
+||zedo.com^
+||smartadserver.com^
+||adform.net^
+||casalemedia.com^
+||moatads.com^
+
+! --- Contoh host dari template (tetap dipertahankan) ---
+||ads.example-adnetwork.com^
+||popunder.example-tracker.net^
+
+
+! ------------------------------------------------------------
+! 2. BLOKIR POLA URL IKLAN / BANNER / POPUP
+! ------------------------------------------------------------
+/ads/banner-gif
+/popup-ad.js
+/popunder.js
+/pop-under
+/popunder
+/popup-ad
+/popupads
+/adframe.
+/ad-banner
+/banner-gif
+/ads/banner
+/adserver/
+/adsbygoogle.js
+/show_ads.js
+/pagead/js/
+/pagead/ads
+/pagead/show_ads
+/ad_popup
+/interstitial-ad
+/overlay-ad
+
+
+! ------------------------------------------------------------
+! 3. SEMBUNYIKAN ELEMEN POPUP & BANNER GIF (CSS selector aman)
+! ------------------------------------------------------------
+
+! --- Popup / overlay iklan ---
+##.ad-popup, .popup-overlay, .floating-banner, [id*="ad-banner"], [class*="banner-gif"]
+##.popup-ad, .popup-ads, .popunder, .pop-under, .ad-overlay, .ads-overlay, .overlay-ad
+##.modal-ad, .ad-modal, .interstitial-ad, .ad-interstitial, .adblock-popup
+##[id*="popup-ad"], [id*="popupad"], [id*="popunder"], [id*="ad-overlay"]
+##[class*="popup-ad"], [class*="popupad"], [class*="ad-overlay"], [class*="ad-modal"]
+
+! --- Banner melayang / sticky / pojok layar ---
+##.floating-ad, .float-ad, .sticky-ad, .sticky-banner, .fixed-ad, .corner-ad
+##.ad-floating, .ad-sticky, .ad-fixed, .ad-footer, .ad-bottom, .bottom-ad, .footer-ad
+##[id*="floating-ad"], [id*="sticky-ad"], [class*="floating-ad"], [class*="sticky-ad"]
+##[class*="ad-bottom"], [class*="ad-footer"], [id*="ad-footer"]
+
+! --- Banner iklan umum ---
+##.ad-banner, .ads-banner, .banner-ad, .banner-ads, .adsbox, .adbox, .ad-box, .ad-container
+##.ad-wrapper, .ads-wrapper, .ad-slot, .ad-unit, .advert, .advertisement, .adsbygoogle
+##ins.adsbygoogle, ins[class*="adsbygoogle"]
+##[id^="div-gpt-ad"], [id^="google_ads"], [id^="ad-slot"], [id^="adslot"]
+##[class^="ad-slot"], [class*="advertisement"], [aria-label="Advertisement"], [aria-label="Iklan"]
+
+! --- Iklan GIF (banner animasi) ---
+##a[target="_blank"] > img[src$=".gif"]
+##a[rel*="sponsored"] > img[src$=".gif"]
+##a[href*="utm_source"] > img[src$=".gif"]
+##img[src*="banner"][src$=".gif"]
+##img[src*="/ads/"][src$=".gif"]
+##img[src*="popup"][src$=".gif"]
+
+! --- Iframe iklan ---
+##iframe[src*="doubleclick"], iframe[src*="googlesyndication"], iframe[src*="adsterra"]
+##iframe[src*="popads"], iframe[src*="exoclick"], iframe[src*="propellerads"]
+##iframe[id*="ad-"], iframe[class*="ad-"], iframe[name*="google_ads"]
+
+! --- Link iklan / afiliasi terselubung ---
+##a[href*="popads.net"], a[href*="adsterra.com"], a[href*="exoclick.com"]
+##a[href*="propellerads.com"], a[href*="onclickads.net"], a[href*="clickadu.com"]
+##a[href*="bit.ly"][target="_blank"] > img
+
+
+! ------------------------------------------------------------
+! 4. PENGECUALIAN (OPSIONAL)
+!    Aktifkan baris di bawah (hapus tanda "!") jika ada situs
+!    yang rusak, ganti domain sesuai situs bermasalah.
+! ------------------------------------------------------------
+! @@||situs-kamu.com^$document
+! @@||cdn-player-situs.com^$script
