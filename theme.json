@@ -1,0 +1,19 @@
+{
+  "active_theme": "none",
+  "themes": {
+    "ramadhan": false,
+    "idul_fitri": false,
+    "christmas": true,
+    "halloween": false,
+    "new_year": false,
+    "imlek": false
+  },
+  "files": {
+    "ramadhan": "tema/ramadhan.xml",
+    "idul_fitri": "tema/idul_fitri.xml",
+    "christmas": "tema/christmas.xml",
+    "halloween": "tema/halloween.xml",
+    "new_year": "tema/new_year.xml",
+    "imlek": "tema/imlek.xml"
+  }
+}
