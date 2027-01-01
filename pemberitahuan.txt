@@ -1,5 +1,7 @@
-* 1 Jan 2027 | 7:14 WIB
+* 1 Jan 2027 | 18:09 WIB
 
 ## Bakal rombak keseluruhan ui dan optimasi beberapa fitur agar semua page kompatibel dengan aplikasi.
+
+## Bakal pangkas beberapa fitur juga, karna ribet ngurusin fitur a, b, c, d
 
 No ETA & Tidak akan menjadi rilis update selanjutnya untuk app ini dulu.
