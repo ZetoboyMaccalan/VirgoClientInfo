@@ -1,1 +1,5 @@
-## Bakal ada update nanti, soalnya aku lupa nambahin buat hapus & edit url drama yg ditambahin:3
+* 1 Jan 2027 | 7:14 WIB
+
+## Bakal rombak keseluruhan ui dan optimasi beberapa fitur agar semua page kompatibel dengan aplikasi.
+
+No ETA & Tidak akan menjadi rilis update selanjutnya untuk app ini dulu.
